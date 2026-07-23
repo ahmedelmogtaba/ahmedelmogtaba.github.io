@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AhmedElmogtaba Abdelaziz — Machine Learning Research</title>
+<meta name="description" content="AhmedElmogtaba Abdelaziz — machine learning research engineer working on Arabic speech, multilingual NLP, and agentic AI systems.">
+<meta name="author" content="AhmedElmogtaba Abdelaziz">
+
+<!-- Social preview -->
+<meta property="og:title" content="AhmedElmogtaba Abdelaziz">
+<meta property="og:description" content="Machine learning research engineer — Arabic speech, multilingual NLP, agentic AI.">
+<meta property="og:type" content="website">
+
+<!--
+  ═══════════════════════════════════════════════════════════
+  READY TO PUBLISH. Just keep profile.jpg in the same folder
+  as this file. The CV download button is currently commented
+  out in the sidebar — see the note there to switch it back on.
+
+  TO HOST FREE:
+    • GitHub Pages — rename to index.html, push to a repo named
+      ahmedelmogtaba.github.io, enable Pages in Settings.
+    • Or drag this file onto app.netlify.com/drop
+  ═══════════════════════════════════════════════════════════
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#F7F6F1;
+    --surface:#FFFFFF;
+    --ink:#191B1C;
+    --muted:#54595C;
+    --faint:#8C918F;
+    --pine:#12403C;
+    --pine-soft:#2C6D66;
+    --ochre:#A66A16;
+    --line:#E4E1D8;
+    --line-strong:#D3CFC3;
+
+    --display:"Newsreader",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,-apple-system,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,monospace;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--sans);font-size:16px;line-height:1.62;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  a{color:var(--pine);text-decoration:none;}
+  a:hover{color:var(--pine-soft);}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--pine-soft);outline-offset:3px;border-radius:2px;}
+  h1,h2,h3{margin:0;}
+  p{margin:0 0 15px;}
+  p:last-child{margin-bottom:0;}
+  .muted{color:var(--muted);}
+
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:14px;top:14px;background:var(--pine);color:var(--paper);
+    padding:9px 14px;border-radius:3px;z-index:99;}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 30px;
+    display:grid;grid-template-columns:296px 1fr;gap:70px;align-items:start;}
+
+  /* ─────────── SIDEBAR ─────────── */
+  .side{position:sticky;top:0;height:100vh;overflow-y:auto;
+    padding:54px 0 36px;display:flex;flex-direction:column;}
+  .side::-webkit-scrollbar{width:0;}
+
+  /* Photo. To fall back to initials, replace the <img> with
+     <div class="avatar" aria-hidden="true">AE</div> */
+  .avatar{width:78px;height:78px;border-radius:50%;object-fit:cover;
+    object-position:center 32%;
+    background:var(--line);
+    border:1px solid var(--line-strong);
+    box-shadow:0 1px 3px rgba(18,64,60,.10);
+    margin-bottom:22px;
+    display:flex;align-items:center;justify-content:center;
+    color:#E9F0EE;font-family:var(--display);font-size:26px;font-weight:500;
+    letter-spacing:.02em;flex:none;}
+
+  .name{font-family:var(--display);font-weight:500;font-size:31px;line-height:1.08;
+    letter-spacing:-.015em;color:var(--pine);margin-bottom:9px;}
+  .role{font-size:14px;font-weight:500;margin-bottom:2px;}
+  .affil{font-size:13.5px;color:var(--muted);margin-bottom:16px;}
+
+  /* signature element: a speech waveform — the subject of the work */
+  .wave{width:100%;height:26px;margin-bottom:20px;display:block;color:var(--pine-soft);}
+  .wave rect{transform-box:fill-box;transform-origin:center;}
+  @media (prefers-reduced-motion:no-preference){
+    .wave rect{animation:pulse 3.2s ease-in-out infinite;}
+    @keyframes pulse{0%,100%{transform:scaleY(1);}50%{transform:scaleY(.42);}}
+  }
+
+  .tagline{font-size:13.5px;color:var(--muted);line-height:1.55;
+    padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:22px;}
+
+  .nav{list-style:none;margin:0 0 24px;padding:0;}
+  .nav a{display:flex;gap:11px;font-family:var(--mono);font-size:11.5px;
+    letter-spacing:.05em;text-transform:uppercase;color:var(--muted);
+    padding:5px 0;transition:color .18s ease;}
+  .nav .num{color:var(--faint);}
+  .nav a:hover,.nav a.active{color:var(--pine);}
+  .nav a.active .num{color:var(--ochre);}
+
+  .contacts{margin-top:auto;padding-top:20px;border-top:1px solid var(--line);
+    display:flex;flex-direction:column;gap:6px;}
+  .contacts a,.contacts span.row{display:flex;align-items:baseline;gap:9px;
+    font-size:13px;color:var(--ink);}
+  .contacts a:hover{color:var(--pine-soft);}
+  .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.06em;
+    text-transform:uppercase;color:var(--faint);width:56px;flex:none;}
+  .cv-btn{margin-top:14px;display:flex;align-items:center;justify-content:center;gap:8px;
+    font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--paper)!important;background:var(--pine);padding:10px 14px;border-radius:3px;
+    transition:background .18s ease;}
+  .cv-btn:hover{background:var(--pine-soft);}
+
+  /* ─────────── MAIN ─────────── */
+  main{padding:54px 0 84px;min-width:0;}
+  .section{padding-bottom:50px;scroll-margin-top:32px;}
+  .section:last-of-type{padding-bottom:36px;}
+
+  .eyebrow{display:flex;align-items:center;gap:13px;
+    font-family:var(--mono);font-size:11px;letter-spacing:.15em;text-transform:uppercase;
+    color:var(--ochre);margin-bottom:17px;}
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line);}
+
+  h2.h{font-family:var(--display);font-weight:500;font-size:25px;
+    color:var(--pine);letter-spacing:-.012em;margin-bottom:16px;}
+  .lede{font-family:var(--display);font-size:21px;line-height:1.48;margin-bottom:20px;}
+
+  /* news */
+  .news{list-style:none;margin:0;padding:0;}
+  .news li{display:grid;grid-template-columns:78px 1fr;gap:16px;
+    padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;}
+  .news li:last-child{border-bottom:none;}
+  .news .when{font-family:var(--mono);font-size:11px;color:var(--faint);
+    letter-spacing:.03em;padding-top:4px;}
+
+  /* interests */
+  .interests{list-style:none;margin:0;padding:0;display:grid;
+    grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
+    border:1px solid var(--line);border-radius:4px;overflow:hidden;}
+  .interests li{background:var(--surface);padding:17px 19px;}
+  .interests h3{font-size:14px;font-weight:600;margin-bottom:4px;}
+  .interests p{font-size:13px;color:var(--muted);line-height:1.5;margin:0;}
+
+  /* publications */
+  .pub{display:grid;grid-template-columns:82px 1fr;gap:20px;
+    padding:17px 0;border-top:1px solid var(--line);}
+  .pub:first-of-type{border-top:none;padding-top:2px;}
+  .venue{font-family:var(--mono);font-size:10.5px;line-height:1.5;
+    letter-spacing:.03em;color:var(--pine);padding-top:4px;}
+  .venue .yr{display:block;color:var(--faint);}
+  .ptitle{font-size:15.5px;font-weight:600;line-height:1.4;margin-bottom:4px;}
+  .authors{font-size:13px;color:var(--muted);margin-bottom:6px;line-height:1.5;}
+  .authors .me{color:var(--ink);font-weight:600;
+    box-shadow:inset 0 -2px 0 rgba(166,106,22,.5);}
+  .plinks{font-family:var(--mono);font-size:11px;letter-spacing:.04em;
+    display:flex;gap:15px;flex-wrap:wrap;}
+  .plinks a{color:var(--pine-soft);}
+  .plinks a::before{content:"↗\00a0";color:var(--faint);}
+  .flag{display:inline-block;font-family:var(--mono);font-size:9.5px;
+    letter-spacing:.07em;text-transform:uppercase;color:var(--ochre);
+    border:1px solid rgba(166,106,22,.35);border-radius:2px;
+    padding:1px 5px;margin-left:7px;vertical-align:2px;}
+
+  /* entries */
+  .entry{display:grid;grid-template-columns:132px 1fr;gap:22px;
+    padding:16px 0;border-top:1px solid var(--line);}
+  .entry:first-of-type{border-top:none;padding-top:2px;}
+  .when{font-family:var(--mono);font-size:11px;color:var(--muted);
+    letter-spacing:.02em;padding-top:4px;line-height:1.55;}
+  .etitle{font-size:15.5px;font-weight:600;margin-bottom:1px;}
+  .org{font-size:13.5px;color:var(--pine);margin-bottom:7px;}
+  .edesc{font-size:14px;color:var(--muted);line-height:1.56;}
+  .edesc strong{color:var(--ink);font-weight:600;}
+  .edesc ul{margin:7px 0 0;padding-left:17px;}
+  .edesc li{margin:4px 0;}
+
+  /* projects */
+  .projects{display:grid;grid-template-columns:1fr 1fr;gap:15px;}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:5px;
+    padding:19px;transition:border-color .2s ease;}
+  .card:hover{border-color:var(--line-strong);}
+  .card .tag{font-family:var(--mono);font-size:10px;letter-spacing:.07em;
+    text-transform:uppercase;color:var(--ochre);margin-bottom:9px;}
+  .card h3{font-size:15.5px;margin-bottom:7px;}
+  .card p{font-size:13px;color:var(--muted);line-height:1.55;margin:0;}
+  .card .stack{font-family:var(--mono);font-size:10.5px;color:var(--faint);margin-top:11px;}
+
+  /* skills */
+  .skills{display:grid;grid-template-columns:150px 1fr;gap:14px 20px;font-size:13.5px;}
+  .skills dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;
+    text-transform:uppercase;color:var(--pine);padding-top:3px;}
+  .skills dd{margin:0;color:var(--muted);}
+
+  /* awards */
+  .awards{list-style:none;margin:0;padding:0;}
+  .awards li{display:grid;grid-template-columns:82px 1fr;gap:18px;
+    padding:11px 0;border-top:1px solid var(--line);font-size:14px;}
+  .awards li:first-child{border-top:none;padding-top:2px;}
+  .awards .when{padding-top:2px;}
+  .awards .muted{display:block;font-size:13px;margin-top:2px;}
+
+  footer{border-top:1px solid var(--line);padding:26px 0 60px;font-size:12.5px;
+    color:var(--faint);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+  footer a{color:var(--muted);}
+
+  .reveal{opacity:0;transform:translateY(9px);
+    transition:opacity .55s ease,transform .55s ease;}
+  .reveal.in{opacity:1;transform:none;}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none;}
+  }
+
+  /* ─────────── RESPONSIVE ─────────── */
+  @media (max-width:880px){
+    .wrap{grid-template-columns:1fr;gap:0;padding:0 22px;}
+    .side{position:static;height:auto;overflow:visible;padding:40px 0 22px;
+      border-bottom:1px solid var(--line);}
+    .nav{display:none;}
+    .contacts{margin-top:22px;}
+    main{padding:34px 0 56px;}
+    .interests,.projects{grid-template-columns:1fr;}
+    .pub,.entry,.news li,.awards li{grid-template-columns:1fr;gap:5px;}
+    .venue,.when{padding-top:0;}
+    .venue .yr{display:inline;}
+    .skills{grid-template-columns:1fr;gap:3px 0;}
+    .skills dd{margin-bottom:11px;}
+  }
+
+  /* ─────────── PRINT ─────────── */
+  @media print{
+    body{background:#fff;font-size:10.5pt;}
+    .wrap{display:block;max-width:none;padding:0;}
+    .side{position:static;height:auto;overflow:visible;}
+    .nav,.cv-btn,.wave{display:none;}
+    .reveal{opacity:1;transform:none;}
+    .section{page-break-inside:avoid;padding-bottom:22px;}
+    a{color:#000;}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+
+  <!-- ══════════ SIDEBAR ══════════ -->
+  <aside class="side">
+    <img class="avatar" src="profile.jpg" alt="AhmedElmogtaba Abdelaziz" width="72" height="72">
+
+    <h1 class="name">AhmedElmogtaba<br>Abdelaziz</h1>
+    <p class="role">Machine Learning Research Engineer</p>
+    <p class="affil">Arabic speech · Multilingual NLP · Agentic AI</p>
+
+    <svg class="wave" viewBox="0 0 240 26" aria-hidden="true" preserveAspectRatio="none">
+      <g fill="currentColor" opacity=".55">
+        <rect x="0"   y="9"  width="2" height="8"  style="animation-delay:0s"></rect>
+        <rect x="6"   y="5"  width="2" height="16" style="animation-delay:.09s"></rect>
+        <rect x="12"  y="1"  width="2" height="24" style="animation-delay:.18s"></rect>
+        <rect x="18"  y="7"  width="2" height="12" style="animation-delay:.27s"></rect>
+        <rect x="24"  y="10" width="2" height="6"  style="animation-delay:.36s"></rect>
+        <rect x="30"  y="4"  width="2" height="18" style="animation-delay:.45s"></rect>
+        <rect x="36"  y="8"  width="2" height="10" style="animation-delay:.54s"></rect>
+        <rect x="42"  y="2"  width="2" height="22" style="animation-delay:.63s"></rect>
+        <rect x="48"  y="11" width="2" height="4"  style="animation-delay:.72s"></rect>
+        <rect x="54"  y="6"  width="2" height="14" style="animation-delay:.81s"></rect>
+        <rect x="60"  y="9"  width="2" height="8"  style="animation-delay:.9s"></rect>
+        <rect x="66"  y="3"  width="2" height="20" style="animation-delay:.99s"></rect>
+        <rect x="72"  y="7"  width="2" height="12" style="animation-delay:1.08s"></rect>
+        <rect x="78"  y="10" width="2" height="6"  style="animation-delay:1.17s"></rect>
+        <rect x="84"  y="5"  width="2" height="16" style="animation-delay:1.26s"></rect>
+        <rect x="90"  y="1"  width="2" height="24" style="animation-delay:1.35s"></rect>
+        <rect x="96"  y="8"  width="2" height="10" style="animation-delay:1.44s"></rect>
+        <rect x="102" y="11" width="2" height="4"  style="animation-delay:1.53s"></rect>
+        <rect x="108" y="6"  width="2" height="14" style="animation-delay:1.62s"></rect>
+        <rect x="114" y="2"  width="2" height="22" style="animation-delay:1.71s"></rect>
+        <rect x="120" y="9"  width="2" height="8"  style="animation-delay:1.8s"></rect>
+        <rect x="126" y="4"  width="2" height="18" style="animation-delay:1.89s"></rect>
+        <rect x="132" y="10" width="2" height="6"  style="animation-delay:1.98s"></rect>
+        <rect x="138" y="7"  width="2" height="12" style="animation-delay:2.07s"></rect>
+        <rect x="144" y="3"  width="2" height="20" style="animation-delay:2.16s"></rect>
+        <rect x="150" y="9"  width="2" height="8"  style="animation-delay:2.25s"></rect>
+        <rect x="156" y="11" width="2" height="4"  style="animation-delay:2.34s"></rect>
+        <rect x="162" y="5"  width="2" height="16" style="animation-delay:2.43s"></rect>
+        <rect x="168" y="8"  width="2" height="10" style="animation-delay:2.52s"></rect>
+        <rect x="174" y="2"  width="2" height="22" style="animation-delay:2.61s"></rect>
+        <rect x="180" y="10" width="2" height="6"  style="animation-delay:2.7s"></rect>
+        <rect x="186" y="6"  width="2" height="14" style="animation-delay:2.79s"></rect>
+        <rect x="192" y="9"  width="2" height="8"  style="animation-delay:2.88s"></rect>
+        <rect x="198" y="4"  width="2" height="18" style="animation-delay:2.97s"></rect>
+        <rect x="204" y="11" width="2" height="4"  style="animation-delay:3.06s"></rect>
+        <rect x="210" y="7"  width="2" height="12" style="animation-delay:3.15s"></rect>
+        <rect x="216" y="3"  width="2" height="20" style="animation-delay:3.24s"></rect>
+        <rect x="222" y="10" width="2" height="6"  style="animation-delay:3.33s"></rect>
+        <rect x="228" y="8"  width="2" height="10" style="animation-delay:3.42s"></rect>
+        <rect x="234" y="9"  width="2" height="8"  style="animation-delay:3.51s"></rect>
+      </g>
+    </svg>
+
+    <p class="tagline">I build speech and language systems for Arabic and other under-resourced languages — from research prototype to production.</p>
+
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#about"><span class="num">01</span> About</a></li>
+        <li><a href="#research"><span class="num">02</span> Research</a></li>
+        <li><a href="#publications"><span class="num">03</span> Publications</a></li>
+        <li><a href="#experience"><span class="num">04</span> Experience</a></li>
+        <li><a href="#education"><span class="num">05</span> Education</a></li>
+        <li><a href="#teaching"><span class="num">06</span> Teaching</a></li>
+        <li><a href="#projects"><span class="num">07</span> Projects</a></li>
+        <li><a href="#awards"><span class="num">08</span> Awards</a></li>
+        <li><a href="#skills"><span class="num">09</span> Skills</a></li>
+      </ul>
+    </nav>
+
+    <div class="contacts">
+      <a href="mailto:aali@aimsammi.org"><span class="lbl">Email</span>aali@aimsammi.org</a>
+      <a href="https://scholar.google.com/citations?user=zMBlgQMAAAAJ&amp;hl=en"><span class="lbl">Scholar</span>Google Scholar</a>
+      <a href="https://github.com/ahmedelmogtaba"><span class="lbl">GitHub</span>ahmedelmogtaba</a>
+      <a href="https://www.linkedin.com/in/ahmedelmogtaba-abdelaziz-a395b3208/"><span class="lbl">LinkedIn</span>ahmedelmogtaba-abdelaziz</a>
+      <!-- CV button — removed for now.
+           To restore: drop cv.pdf beside this file and delete the
+           comment markers around the line below.
+      <a class="cv-btn" href="cv.pdf">Curriculum Vitae →</a>
+      -->
+    </div>
+  </aside>
+
+  <!-- ══════════ MAIN ══════════ -->
+  <main id="main">
+
+    <!-- 01 ABOUT -->
+    <section class="section reveal" id="about">
+      <p class="eyebrow">01 — About</p>
+      <p class="lede">I’m a machine learning research engineer working on Arabic speech and multilingual NLP. I’m applying to graduate programs to study these problems in more depth.</p>
+      <p>I work on speech and language systems for Arabic. Right now I’m a research collaborator with the <strong>Qatar Computing Research Institute</strong>, fine-tuning text-to-speech models for Arabic voice cloning. My focus is covering different Arabic dialects and making cloned voices sound close to the original speaker.</p>
+      <p>Before this I spent two years at <strong>aiXplain</strong>. I co-developed <strong>Bel Esprit</strong>, a multi-agent system that turns unclear user requests into working AI model pipelines, published at ACL 2025. I also benchmarked generative models and deployed speech, OCR, and translation systems that real users depended on.</p>
+      <p>I came to research through engineering. I studied electrical and electronics engineering / software engineering at the <strong>University of Khartoum</strong>, worked two years as a backend developer, then completed the <strong>African Master’s in Machine Intelligence</strong> and a research internship at <strong>EPFL</strong>. So I know how models behave in experiments and in production. I want to bring that to a PhD on speech and language technology for low-resource languages.</p>
+    </section>
+
+    <!-- 02 RESEARCH -->
+    <section class="section reveal" id="research">
+      <p class="eyebrow">02 — Research interests</p>
+      <h2 class="h">What I want to work on</h2>
+      <p class="muted">I’m drawn to the problems that appear when you leave the high-resource, English-shaped centre of NLP. Four threads I keep returning to:</p>
+      <ul class="interests">
+        <li>
+          <h3>Arabic &amp; low-resource speech</h3>
+          <p>Text-to-speech, voice cloning, and ASR across Modern Standard Arabic and its dialects, where orthography is ambiguous and clean data is scarce.</p>
+        </li>
+        <li>
+          <h3>Dialectal &amp; multilingual NLP</h3>
+          <p>Translation and transfer across dialect continua — including building the parallel data that doesn’t yet exist for these varieties.</p>
+        </li>
+        <li>
+          <h3>Adapting foundation models</h3>
+          <p>Efficient fine-tuning and honest evaluation of large speech and language models on limited, noisy, real-world corpora.</p>
+        </li>
+        <li>
+          <h3>Agentic systems</h3>
+          <p>Multi-agent orchestration for composing models into pipelines, and the evaluation methods that tell us whether they actually work.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 03 PUBLICATIONS -->
+    <section class="section reveal" id="publications">
+      <p class="eyebrow">03 — Publications</p>
+      <h2 class="h">Publications</h2>
+
+      <article class="pub">
+        <div class="venue">ACL<span class="yr">2025</span></div>
+        <div>
+          <p class="ptitle">Bel Esprit: Multi-Agent Framework for Building AI Model Pipelines</p>
+          <p class="authors">Yunsu Kim, <span class="me">AhmedElmogtaba Abdelaziz</span>, Thiago Castro Ferreira, Mohamed Al-Badrashiny, Hassan Sawaf<br>
+          <em>Proceedings of the 63rd Annual Meeting of the ACL (Vol. 3: System Demonstrations)</em></p>
+          <div class="plinks">
+            <a href="https://aclanthology.org/2025.acl-demo.32/">ACL Anthology</a>
+            <a href="https://arxiv.org/abs/2412.14684">arXiv:2412.14684</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="venue">LREC-<br>COLING<span class="yr">2024</span></div>
+        <div>
+          <p class="ptitle">LLM-based MT Data Creation: Dialectal to MSA Translation Shared Task<span class="flag">First author</span></p>
+          <p class="authors"><span class="me">AhmedElmogtaba Abdelmoniem Ali Abdelaziz</span>, Ashraf Hatim Elneima, Kareem Darwish<br>
+          <em>6th Workshop on Open-Source Arabic Corpora and Processing Tools (OSACT6) @ LREC-COLING 2024</em>, pp. 112–116, Torino, Italy</p>
+          <div class="plinks">
+            <a href="https://aclanthology.org/2024.osact-1.14/">ACL Anthology</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="venue">LREC-<br>COLING<span class="yr">2024</span></div>
+        <div>
+          <p class="ptitle">OSACT6 Dialect to MSA Translation Shared Task Overview<span class="flag">Task organiser</span></p>
+          <p class="authors">Ashraf Hatim Elneima, <span class="me">AhmedElmogtaba Abdelmoniem Ali Abdelaziz</span>, Kareem Darwish<br>
+          <em>6th Workshop on Open-Source Arabic Corpora and Processing Tools (OSACT6) @ LREC-COLING 2024</em>, pp. 93–97, Torino, Italy</p>
+          <div class="plinks">
+            <a href="https://aclanthology.org/2024.osact-1.11/">ACL Anthology</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="venue">arXiv<span class="yr">2024</span></div>
+        <div>
+          <p class="ptitle">Creating Arabic LLM Prompts at Scale</p>
+          <p class="authors">Abdelrahman El-Sheikh, <span class="me">Ahmed Elmogtaba</span>, Kareem Darwish, Muhammad Elmallah, Ashraf Elneima, Hassan Sawaf<br>
+          <em>arXiv preprint</em></p>
+          <div class="plinks">
+            <a href="https://arxiv.org/abs/2408.05882">arXiv:2408.05882</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 04 EXPERIENCE -->
+    <section class="section reveal" id="experience">
+      <p class="eyebrow">04 — Experience</p>
+      <h2 class="h">Experience</h2>
+
+      <div class="entry">
+        <div class="when">2025 — Present</div>
+        <div>
+          <p class="etitle">Research Engineer, Arabic Voice AI<span class="flag">Research collaboration</span></p>
+          <p class="org">In collaboration with the Qatar Computing Research Institute (QCRI) · Remote</p>
+          <p class="edesc">Independent research collaboration — not an employment position. Fine-tuning a flow-matching text-to-speech model for Arabic voice cloning on a large-scale Arabic corpus. Built end-to-end pipelines for data preparation, multi-GPU training, and voice-cloning inference, adapting and debugging the upstream codebase for the Arabic setting.</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Nov 2023 — Jan 2026</div>
+        <div>
+          <p class="etitle">AI / ML Research Engineer</p>
+          <p class="org">aiXplain, Inc. — Los Gatos, California · Remote</p>
+          <div class="edesc">
+            <ul>
+              <li><strong>Agentic AI &amp; research:</strong> co-developed Bel Esprit, a multi-agent framework for building and orchestrating AI model pipelines (ACL 2025 System Demonstrations); built agentic LLM components for HR insight generation and a business-intelligence tool.</li>
+              <li><strong>Model training &amp; evaluation:</strong> fine-tuned and benchmarked LLaMA 2, BLOOMZ, Jais, and mT5 for Arabic and multilingual tasks; led generative-model benchmarking, improving model-selection efficiency and cutting inference latency by up to 10%.</li>
+              <li><strong>Voice &amp; multimodal:</strong> productionised TTS and voice cloning, Whisper-based language identification, an Arabic diacritizer, OCR, and translation models on the platform.</li>
+              <li><strong>Production engineering:</strong> shipped scalable AI services with Docker, AWS, and modular ML pipelines.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Aug — Oct 2023</div>
+        <div>
+          <p class="etitle">Research Intern</p>
+          <p class="org">Visual Intelligence &amp; Learning Lab (VILAB), EPFL — Switzerland</p>
+          <p class="edesc">Supervised by Amir Zamir and Teresa Yeo. Research on forensic facial approximation: built CT-scan preprocessing pipelines (DICOM-to-3D reconstruction, noise and artifact removal, segmentation) and contributed to standardised 3D facial representations for ML-based reconstruction.</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Jun — Aug 2023</div>
+        <div>
+          <p class="etitle">Research Engineer Intern</p>
+          <p class="org">aiXplain, Inc. — Remote</p>
+          <p class="edesc">Built and evaluated open-source NLP models for real-world business applications, improving task performance and reducing processing time through optimised pipelines.</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Oct 2019 — Dec 2020</div>
+        <div>
+          <p class="etitle">Backend Developer</p>
+          <p class="org">Zain Telecom</p>
+          <p class="edesc">Developed and maintained Result Service Applications and Electronic Voucher Distribution systems, improving performance by ~25% and supporting high-throughput APIs handling thousands of daily transactions.</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Dec 2018 — Dec 2020</div>
+        <div>
+          <p class="etitle">Backend Developer</p>
+          <p class="org">Interface Company</p>
+          <p class="edesc">Built backend services for an e-commerce platform (Beko) in Java and Spring Boot, reducing API latency by ~35% and improving scalability under concurrent load.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 EDUCATION -->
+    <section class="section reveal" id="education">
+      <p class="eyebrow">05 — Education</p>
+      <h2 class="h">Education</h2>
+
+      <div class="entry">
+        <div class="when">Jan — Dec 2021</div>
+        <div>
+          <p class="etitle">Master of Machine Learning — AMMI</p>
+          <p class="org">African Master’s in Machine Intelligence · AIMS Senegal</p>
+          <p class="edesc">Intensive ML master’s hosted by the African Institute for Mathematical Sciences in partnership with Meta and Google. Coursework: machine learning foundations, computer vision, 3D computer vision, geometric deep learning, NLP, kernel methods, graph neural networks, and reinforcement learning.</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Sep 2013 — Sep 2018</div>
+        <div>
+          <p class="etitle">BSc (Honours), Electronic Systems &amp; Software Engineering</p>
+          <p class="org">University of Khartoum — First Class Honours</p>
+          <p class="edesc">Foundation in signals, systems, mathematics, and software engineering that underpins my work in speech and machine learning.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 TEACHING -->
+    <section class="section reveal" id="teaching">
+      <p class="eyebrow">06 — Teaching</p>
+      <h2 class="h">Teaching</h2>
+
+      <div class="entry">
+        <div class="when">2022</div>
+        <div>
+          <p class="etitle">Teaching Assistant — Machine Learning &amp; Deep Learning</p>
+          <p class="org">AMMI · AIMS Senegal</p>
+          <p class="edesc">Supported teaching in machine learning, computer vision, NLP, optimisation, geometric deep learning, and reinforcement learning. Led tutorials, office hours, and grading for 30+ students.</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">2018 — 2019</div>
+        <div>
+          <p class="etitle">Teaching Assistant — Circuit Design &amp; Computer-Aided Design</p>
+          <p class="org">University of Khartoum</p>
+          <p class="edesc">Ran lab sessions and tutorials for undergraduate electronics courses.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 PROJECTS -->
+    <section class="section reveal" id="projects">
+      <p class="eyebrow">07 — Selected projects</p>
+      <h2 class="h">Selected projects</h2>
+      <div class="projects">
+        <div class="card">
+          <p class="tag">Speech · 2025</p>
+          <h3>Arabic voice cloning</h3>
+          <p>End-to-end fine-tuning of a flow-matching TTS model on a large Arabic podcast corpus, with data preparation, multi-GPU training, and inference pipelines built around dialect coverage and reference-voice fidelity.</p>
+          <p class="stack">PyTorch · Accelerate · Slurm · TTS</p>
+        </div>
+        <div class="card">
+          <p class="tag">Agentic AI · 2024–25</p>
+          <h3>Bel Esprit</h3>
+          <p>A conversational multi-agent system where subagents clarify ambiguous requirements, then build, validate, and populate AI model pipelines. Accepted as a System Demonstration at ACL 2025.</p>
+          <p class="stack">LLM agents · orchestration · evaluation</p>
+        </div>
+        <div class="card">
+          <p class="tag">Translation · 2024</p>
+          <h3>Dialect → MSA translation</h3>
+          <p>Translation across 15 Arabic dialects into Modern Standard Arabic, plus construction of a large LLM-assisted parallel dataset. Second place in the OSACT 2024 shared task; two LREC-COLING papers.</p>
+          <p class="stack">MT · LLM data creation · Arabic</p>
+        </div>
+        <div class="card">
+          <p class="tag">3D vision · 2023</p>
+          <h3>Skull-to-face reconstruction</h3>
+          <p>Forensic facial approximation at EPFL VILAB. Built the CT-scan preprocessing pipeline — DICOM-to-3D, artifact removal, segmentation — and standardised 3D facial models for ML reconstruction.</p>
+          <p class="stack">DICOM · 3D reconstruction · segmentation</p>
+        </div>
+        <div class="card">
+          <p class="tag">Detection · 2021</p>
+          <h3>Bee monitoring for biodiversity</h3>
+          <p>Detection, counting, and tracking of honeybees and bumblebees in video using YOLOv4/v5, YOLOR, and Faster R-CNN with Deep SORT — a study in small-object detection and architecture benchmarking.</p>
+          <p class="stack">YOLO · Faster R-CNN · Deep SORT</p>
+        </div>
+        <div class="card">
+          <p class="tag">Open source · 2022</p>
+          <h3>Ivy contributor</h3>
+          <p>Contributed to Ivy, a framework unifying JAX, TensorFlow, PyTorch, and NumPy through automated code translation.</p>
+          <p class="stack">Python · framework interop</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 AWARDS -->
+    <section class="section reveal" id="awards">
+      <p class="eyebrow">08 — Awards &amp; honours</p>
+      <h2 class="h">Awards &amp; honours</h2>
+      <ul class="awards">
+        <li>
+          <span class="when">2024</span>
+          <span><strong>2nd place</strong> — OSACT 2024 Shared Task, Arabic dialect to MSA machine translation
+          <span class="muted">6th OSACT Workshop @ LREC-COLING 2024. 29 teams registered.</span></span>
+        </li>
+        <li>
+          <span class="when">2021</span>
+          <span><strong>3rd place</strong> — Cassava leaf disease classification, in-class Kaggle competition
+          <span class="muted">Semi-supervised fine-tuning over 12,595 unlabelled and 9,436 labelled images. Competition led by Laurens van der Maaten (FAIR).</span></span>
+        </li>
+        <li>
+          <span class="when">2021</span>
+          <span><strong>AMMI Fellowship</strong> — African Master’s in Machine Intelligence
+          <span class="muted">Fully funded programme hosted by AIMS with Meta and Google.</span></span>
+        </li>
+        <li>
+          <span class="when">2018</span>
+          <span><strong>First Class Honours</strong> — University of Khartoum</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 09 SKILLS -->
+    <section class="section reveal" id="skills">
+      <p class="eyebrow">09 — Technical skills</p>
+      <h2 class="h">Technical skills</h2>
+      <dl class="skills">
+        <dt>Speech</dt>
+        <dd>TTS, voice cloning, ASR, language identification from audio; Whisper, Wav2Vec, flow-matching TTS</dd>
+
+        <dt>NLP</dt>
+        <dd>Machine translation, multilingual and dialectal Arabic NLP, retrieval-augmented pipelines, prompt engineering at scale</dd>
+
+        <dt>Model training</dt>
+        <dd>PyTorch, Hugging Face Transformers, distributed multi-GPU training (Accelerate), LLM and speech-model fine-tuning</dd>
+
+        <dt>Agentic AI</dt>
+        <dd>LangChain, LangGraph, multi-agent orchestration, tool-using agents, LLM-driven pipelines</dd>
+
+        <dt>Research</dt>
+        <dd>Benchmarking and evaluation of generative models, reproducible experimentation, scientific writing</dd>
+
+        <dt>Languages</dt>
+        <dd>Python, C++, Java, JavaScript, SQL</dd>
+
+        <dt>Infrastructure</dt>
+        <dd>FastAPI, Docker, AWS, Slurm / HPC, PostgreSQL, MySQL, Redis</dd>
+
+        <dt>Spoken</dt>
+        <dd>Arabic (native), English (fluent)</dd>
+      </dl>
+    </section>
+
+    <footer>
+      <span>© 2026 AhmedElmogtaba Abdelaziz</span>
+      <span>Updated July 2026 · <a href="mailto:aali@aimsammi.org">aali@aimsammi.org</a></span>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  var links = [].slice.call(document.querySelectorAll('.nav a'));
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+
+  if (!('IntersectionObserver' in window)){
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+
+  var spy = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting && map[e.target.id]){
+        links.forEach(function(l){ l.classList.remove('active'); });
+        map[e.target.id].classList.add('active');
+      }
+    });
+  }, { rootMargin:'-42% 0px -52% 0px', threshold:0 });
+
+  Object.keys(map).forEach(function(id){
+    var s = document.getElementById(id);
+    if (s) spy.observe(s);
+  });
+
+  var rev = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ e.target.classList.add('in'); rev.unobserve(e.target); }
+    });
+  }, { rootMargin:'0px 0px -6% 0px', threshold:0.05 });
+  document.querySelectorAll('.reveal').forEach(function(el){ rev.observe(el); });
+})();
+</script>
+</body>
+</html>
